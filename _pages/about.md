@@ -14,7 +14,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
-Welcome to my website! I am currently a PhD Student at the Department of Climate, Meteorology, and Atmospheric Science (CLIMAS) in University of Illinois Urbana-Champaign, working with [Prof. Kelvin Droegemeier](https://climas.illinois.edu/directory/profile/kkd). I am interested in **understanding and improving the predictability of deep convective storms**, by combining physics-based numerical weather prediction (NWP) and machine learning approaches.
+Welcome to my website! I am currently a PhD Candidate at the Department of Climate, Meteorology, and Atmospheric Science (CLIMAS) in University of Illinois Urbana-Champaign, working with [Prof. Kelvin Droegemeier](https://climas.illinois.edu/directory/profile/kkd). I am interested in **understanding and improving the predictability of deep convective storms**, by combining physics-based numerical weather prediction (NWP) and machine learning approaches.
 
 I started my research career at National Central University, where I studied data assimilation with [Prof. Shu-Chih Yang](https://sites.google.com/view/ncu-predictability/home?authuser=0). My master's research focused on **how large-scale environmental flow adjustment affects mesoscale precipitation prediction**, using a multi-scale ensemble data assimilation system (WRF+LETKF). The key finding was that more accurate environmental flow leads to significantly better precipitation forecasts. This naturally raises further questions: *How do different scales interact in a convective system? Is there a fundamental limit to how well we can predict a storm, and where does it come from?*
 
